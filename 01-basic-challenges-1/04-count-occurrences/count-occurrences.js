@@ -8,16 +8,16 @@ function countOccurrences(str, char) {
   return count
 }
 
-// function countOccurrences(str, char) {
-//   let count = 0
-//   const splittedString = str.split('')
-//   console.log(splittedString)
-//   for (let letter of splittedString) {
-//     if (letter === char) {
-//       count++
-//     }
-//   }
-//   return count
-// }
+function countOccurrences(str, char) {
+  let count = 0
+  const splittedString = str.split('')
+  console.log(splittedString)
+  for (let letter of splittedString) {
+    if (letter === char) {
+      count++
+    }
+  }
+  return count
+}
 
 module.exports = countOccurrences
